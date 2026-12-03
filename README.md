@@ -5,7 +5,7 @@ Aplicación web para administrar el inventario de libros y la red de tiendas de 
 | | |
 |---|---|
 | 🌐 **Sitio publicado** | https://TU-SITIO.rf.gd |
-| 📦 **Repositorio** | https://github.com/TU-USUARIO/bookmanager |
+| 📦 **Repositorio** | https://github.com/Yemary/bookmanager.git |
 | 🛠️ **Hosting** | InfinityFree — [enlace de tu panel] |
 
 ## ✨ Funcionalidades

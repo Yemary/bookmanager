@@ -1,0 +1,128 @@
+/* ===== Tienda: ficha, carrito, pago y pedidos ===== */
+
+/* Estado del libro */
+.cover-wrap { position: relative; }
+
+.cover-wrap.is-off .book-photo,
+.cover-wrap.is-off .book-cover {
+    filter: grayscale(.85);
+    opacity: .7;
+}
+
+.estado-badge {
+    position: absolute;
+    top: 10px;
+    right: -6px;
+    z-index: 2;
+    padding: .18rem .65rem;
+    font-size: .7rem;
+    font-weight: 700;
+    border-radius: .4rem 0 0 .4rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .18);
+}
+
+.estado-disponible { background: #d5f0e2; color: #2c6b4c; }
+.estado-no_disponible { background: #fde4d0; color: #9a5326; }
+.estado-caducado { background: #f9d9d9; color: #a43a3a; }
+
+.estado-pill {
+    display: inline-block;
+    padding: .2rem .7rem;
+    border-radius: 2rem;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+/* Estado del pedido */
+.pill-pendiente { background: #fcf1c8; color: #7a6320; }
+.pill-pagado { background: #d5f0e2; color: #2c6b4c; }
+.pill-cancelado { background: #f9d9d9; color: #a43a3a; }
+
+/* Ficha del libro */
+.detail-cover { max-width: 280px; margin: 0 auto; }
+
+.detail-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--bm-ink);
+}
+
+.detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--bm-accent-dark);
+}
+
+.shelf-actions form { margin: 0; flex: 1; }
+
+/* Métodos de pago */
+.pay-option {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    padding: .9rem 1rem;
+    border: 2px solid var(--bm-line);
+    border-radius: 1rem;
+    background: #fff;
+    cursor: pointer;
+    margin-bottom: .7rem;
+    transition: border-color .15s ease, background .15s ease;
+}
+
+.pay-option:hover { border-color: var(--bm-lav); }
+.pay-option:has(input:checked) { border-color: var(--bm-accent); background: #f7f3fd; }
+.pay-option i { font-size: 1.6rem; color: var(--bm-accent); }
+
+.pay-panel {
+    display: none;
+    background: #fff;
+    border: 2px dashed var(--bm-lav);
+    border-radius: 1rem;
+    padding: 1.1rem;
+    margin-top: 1rem;
+}
+
+.pay-panel.show { display: block; }
+
+/* Tarjeta de vista previa */
+.card-preview {
+    max-width: 340px;
+    aspect-ratio: 1.586;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, #a58ee0, #e6a8c3);
+    color: #fff;
+    padding: 1.1rem 1.25rem;
+    box-shadow: 0 10px 24px rgba(110, 90, 160, .35);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0 auto 1.1rem;
+}
+
+.card-preview .cp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.card-preview .cp-brand { font-size: .95rem; font-weight: 700; letter-spacing: .08em; }
+.card-preview .cp-number { font-size: 1.25rem; letter-spacing: .12em; }
+.card-preview .cp-row { display: flex; justify-content: space-between; font-size: .78rem; text-transform: uppercase; }
+
+/* Resumen de compra */
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .35rem 0;
+}
+
+.summary-total {
+    border-top: 2px dashed var(--bm-line);
+    margin-top: .5rem;
+    padding-top: .6rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.qty-input { width: 84px; }

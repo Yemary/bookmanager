@@ -10,7 +10,7 @@ Tabla
 |  |  |
 | --- | --- |
 | 🌐 **Sitio publicado** | https://yemary.42web.io/views/auth/login.php |
-| 📦 **Repositorio GitHub** |  |
+| 📦 **Repositorio GitHub** | https://github.com/Yemary/bookmanager.git |
 | 🛠️ **Plataforma de alojamiento** | InfinityFree — Hosting gratuito con soporte para PHP y MySQL |
 
 ---
